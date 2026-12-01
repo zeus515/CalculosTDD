@@ -12,7 +12,7 @@ pipeline{
    stages{
       stage('Descarga'){
          steps{
-            git url:'https://github.com/darrsal/CalculosTDD.git', branch:'main'
+            git url:'https://github.com/zeus515/CalculosTDD.git', branch:'main'
          }
       }
       stage('Compilacion'){
